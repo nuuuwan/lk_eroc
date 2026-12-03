@@ -2,24 +2,24 @@
 
 Data Scraped from Registrar of Companies - Sri Lanka (https://eroc.drc.gov.lk)
 
-Scraped **165,044** Companies ([5.08MB](data/companies.tsv)) as of *2026-12-02 10:13:51*.
+Scraped **165,047** Companies ([5.08MB](data/companies.tsv)) as of *2026-12-03 10:13:39*.
 
 *Scraping Progress: 52,728/52,728*
 ✅✅✅✅✅✅✅✅✅✅
 
 ## Selection of Companies
-*Sample of 10/165044*
+*Sample of 10/165047*
 ![data/word_clouds/word_cloud_all.png](data/word_clouds/word_cloud_all.png)
 * (1) PCC00287821 - **99X TECHNOLOGY AS**
 * (18,339) PV00270940 - **BN CONSULTING**
 * (36,677) PV73855 - **DILARDS INTERNATIONAL**
-* (55,015) PV00252942 - **GRAND TRAVELS**
-* (73,353) PV127322 - **KING ELEPHANT OF CEYLON**
-* (91,691) PV00281556 - **MUTHUPAWRA AGRO**
-* (110,029) PV92339 - **PRO WIDE TRADING**
-* (128,367) PV117674 - **SEVEN WINGS ENGINEERING**
-* (146,705) PV97107 - **THE SKYLIFT**
-* (165,044) PV118576 - **ZZAPPIT**
+* (55,016) PV00272888 - **GRAND TRILLIUM**
+* (73,354) PV00212361 - **KING EXOTICA**
+* (91,693) PB5322 - **MUTHUPURA PASSENGER TRANSPORT BUS COMPANY**
+* (110,031) PV00323169 - **PRO WEAR**
+* (128,370) PV117674 - **SEVEN WINGS ENGINEERING**
+* (146,708) PV97107 - **THE SKYLIFT**
+* (165,047) PV118576 - **ZZAPPIT**
 
 ## Latest 1,000 Companies
 *Sample of 10/1000*
@@ -39,18 +39,18 @@ Scraped **165,044** Companies ([5.08MB](data/companies.tsv)) as of *2026-12-02 1
 ## Selection for Companies by Type
 
 ### "PV"
-*Sample of 10/150020*
+*Sample of 10/150023*
 ![data/word_clouds/word_cloud_PV.png](data/word_clouds/word_cloud_PV.png)
 * (1) PV20853 - **A AND A ASSOCIATES**
-* (16,669) PV00219859 - **BLUEPRINT VENTURES**
-* (33,338) PV00218715 - **DIGITRADE HUB**
-* (50,007) PV00293233 - **GOODWILL LANKA**
-* (66,676) PV122741 - **KEVIN ITALIAN FOODS**
-* (83,344) PV119197 - **MOUNTSTACK**
-* (100,013) PV00258909 - **PRESTIGE AGRO NORTH CENTRAL**
-* (116,682) PV74856 - **SEWN EXPORT**
-* (133,351) PV65330 - **THE TRAVELLER`S NET**
-* (150,020) PV118576 - **ZZAPPIT**
+* (16,670) PV00269800 - **BLUEROCKGEMS**
+* (33,339) PV00250493 - **DIGITRAL**
+* (50,008) PV00290593 - **GOODWILL MULTI BUSINESS SYSTEMS**
+* (66,677) PV109619 - **KEVIN REAL ESTATE**
+* (83,346) PV00239432 - **MOURA EDUCATION**
+* (100,015) PV00218615 - **PRESTIGE AGRO HOLDINGS**
+* (116,684) PV116926 - **SEWMINI RICE PRODUCT**
+* (133,353) PV91538 - **THE TRAVELLERS LOUNGE LANKA**
+* (150,023) PV118576 - **ZZAPPIT**
 
 ### ""
 *Sample of 10/6536*
