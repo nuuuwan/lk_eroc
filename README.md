@@ -2,31 +2,31 @@
 
 Data Scraped from Registrar of Companies - Sri Lanka (https://eroc.drc.gov.lk)
 
-Scraped **165,245** Companies ([5.09MB](data/companies.tsv)) as of *2026-12-07 10:09:35*.
+Scraped **165,248** Companies ([5.09MB](data/companies.tsv)) as of *2026-12-09 10:11:50*.
 
 *Scraping Progress: 52,728/52,728*
 ✅✅✅✅✅✅✅✅✅✅
 
 ## Selection of Companies
-*Sample of 10/165245*
+*Sample of 10/165248*
 ![data/word_clouds/word_cloud_all.png](data/word_clouds/word_cloud_all.png)
 * (1) PCC00287821 - **99X TECHNOLOGY AS**
 * (18,361) PV00359173 - **BMS GARMENTS INDUSTRIES**
-* (36,721) PV00264048 - **DILCO HOLDINGS**
-* (55,082) PV123860 - **GRANDMARK CONSTRUCTION**
-* (73,442) PV00210774 - **KING RAAVAN**
-* (91,803) PV00331367 - **MY CAR LANKA**
-* (110,163) PV00290935 - **PRO PLAY**
-* (128,524) PV98203 - **SEVEN TURTLES INVESTMENTS**
-* (146,884) PV8827 - **THE SOLUTIONS GROUP**
-* (165,245) PV118576 - **ZZAPPIT**
+* (36,722) PV00264886 - **DILCO PLANTATION**
+* (55,083) PV20268 - **GRANDMET TRAVELS AND TOURS**
+* (73,444) PV00226277 - **KING REACH YALA WILD**
+* (91,804) PV00217136 - **MY CAR PARKS**
+* (110,165) PV00283139 - **PRO REALTORS**
+* (128,526) PV87774 - **SEVEN VIRGINS RESORTS**
+* (146,887) GA00292273 - **THE SOUP BOWL**
+* (165,248) PV118576 - **ZZAPPIT**
 
 ## Latest 1,000 Companies
 *Sample of 10/1000*
 ![data/word_clouds/word_cloud_latest.png](data/word_clouds/word_cloud_latest.png)
-* (1) PV00365381 - **RIMARKWIN CORPORATE SERVICES**
-* (112) PV00366329 - **WEWALA FOODS**
-* (223) PV00367333 - **ASIRIMATH**
+* (1) PV00365387 - **TERRAVE**
+* (112) PV00366333 - **FELEYNA**
+* (223) PV00367408 - **NOBEL IMPEX**
 * (334) PV00368444 - **PROF-ZONE SOLUTIONS**
 * (445) PV00369521 - **BENCHMARK ROOFING AND CONSTRUCTION**
 * (556) PV00370990 - **OCEANBRIDGE IMPORT AND EXPORT**
@@ -39,18 +39,18 @@ Scraped **165,245** Companies ([5.09MB](data/companies.tsv)) as of *2026-12-07 1
 ## Selection for Companies by Type
 
 ### "PV"
-*Sample of 10/150211*
+*Sample of 10/150214*
 ![data/word_clouds/word_cloud_PV.png](data/word_clouds/word_cloud_PV.png)
 * (1) PV20853 - **A AND A ASSOCIATES**
 * (16,691) PV00281290 - **BLUEPEAK SOLUTIONS**
 * (33,381) PV00275921 - **DIGITUS TECHNOLOGY**
-* (50,071) PV18933 - **GOONATILLEKE HOLDINGS**
-* (66,761) PV84242 - **KEY SPAN HOLDINGS**
-* (83,451) PV00235791 - **MPROZ**
-* (100,141) PV00264234 - **PRESENCE CREATION**
-* (116,831) PV112454 - **SEWINLAK PINNACLE HOLDINGS**
-* (133,521) PV00266929 - **THE TROPIC HUSTLE**
-* (150,211) PV118576 - **ZZAPPIT**
+* (50,072) PV00243930 - **GOONAWARDANE  MOTORCYCLE WORKS**
+* (66,762) PV11248 - **KEY TRAVELS**
+* (83,452) PV00288346 - **MPS PACKAGING**
+* (100,143) PV114292 - **PRESENCE OF NUTRITION**
+* (116,833) PV00281444 - **SEWMI EXPORT**
+* (133,523) PV00258576 - **THE TRUST JOURNEY AND TRAVELERS**
+* (150,214) PV118576 - **ZZAPPIT**
 
 ### ""
 *Sample of 10/6543*
