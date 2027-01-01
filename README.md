@@ -2,24 +2,24 @@
 
 Data Scraped from Registrar of Companies - Sri Lanka (https://eroc.drc.gov.lk)
 
-Scraped **166,982** Companies ([5.14MB](data/companies.tsv)) as of *2026-12-31 10:06:32*.
+Scraped **166,981** Companies ([5.14MB](data/companies.tsv)) as of *2027-01-01 10:06:41*.
 
 *Scraping Progress: 52,728/52,728*
 ✅✅✅✅✅✅✅✅✅✅
 
 ## Selection of Companies
-*Sample of 10/166982*
+*Sample of 10/166981*
 ![data/word_clouds/word_cloud_all.png](data/word_clouds/word_cloud_all.png)
 * (1) PCC00287821 - **99X TECHNOLOGY AS**
 * (18,554) PV00282698 - **BM EVENTS**
 * (37,107) PV16704 - **DILSHAATH INTERNATIONAL INSTITUTE**
 * (55,661) PV00291422 - **GRANDPRO INTERNATIONAL**
 * (74,214) PV00227822 - **KIDDOS.LK**
-* (92,768) PV00211341 - **MURUNKAN WIND POWER**
+* (92,767) PV00335205 - **MURUNGA YOGA CAFE**
 * (111,321) PV00272702 - **PRISH IT**
-* (129,875) PV19595 - **SEVAN PLUS ADVERTISING AND PROMOTIONS**
-* (148,428) PV00268625 - **THE SOFTWARE HOUSE**
-* (166,982) PV118576 - **ZZAPPIT**
+* (129,874) GL41 - **SEVALANKA FOUNDATION**
+* (148,427) PV00268625 - **THE SOFTWARE HOUSE**
+* (166,981) PV118576 - **ZZAPPIT**
 
 ## Latest 1,000 Companies
 *Sample of 10/1000*
@@ -39,18 +39,18 @@ Scraped **166,982** Companies ([5.14MB](data/companies.tsv)) as of *2026-12-31 1
 ## Selection for Companies by Type
 
 ### "PV"
-*Sample of 10/151822*
+*Sample of 10/151821*
 ![data/word_clouds/word_cloud_PV.png](data/word_clouds/word_cloud_PV.png)
 * (1) PV20853 - **A AND A ASSOCIATES**
-* (16,870) PV119379 - **BLUEFIN FRESH**
-* (33,739) PV00213268 - **DILIGENCE LANKA**
-* (50,608) PV00216843 - **GOOGLECOLA**
-* (67,477) PV00237965 - **KENDOR INTERNATIONAL**
-* (84,346) PV104243 - **MOUNT HEAVAN RESORT**
-* (101,215) PV00342498 - **PREMIUM AUTO COLOMBO**
-* (118,084) PV87839 - **SEVENS GROUP**
-* (134,953) PV00266929 - **THE TROPIC HUSTLE**
-* (151,822) PV118576 - **ZZAPPIT**
+* (16,869) PV00241054 - **BLUEFIN EXCLUSIVE**
+* (33,738) PV63991 - **DILIGENCE GLOBAL**
+* (50,607) PV12324 - **GOOFYFOOT**
+* (67,476) PV129097 - **KENDO LANKA**
+* (84,345) PV105564 - **MOUNT GROUP LANKA**
+* (101,214) PV114162 - **PREMIUM AUTO CARE INTERNATIONAL**
+* (118,083) PV00224400 - **SEVENRAY INVESTMENTS**
+* (134,952) PV00266929 - **THE TROPIC HUSTLE**
+* (151,821) PV118576 - **ZZAPPIT**
 
 ### ""
 *Sample of 10/6629*
